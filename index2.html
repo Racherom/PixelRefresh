@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelRefresh - Parallel Scrolling Colors</title>
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            height: 100%;
+            background: black;
+        }
+
+        .color {
+            position: absolute;
+            top: 0;
+            height: 100%;
+            width: 500px;
+            display: flex;
+        }
+
+        #ads {
+            top: 0;
+            width: 80px;
+            height: 100%;
+            background: #f0f0f0;
+            color: black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: sans-serif;
+            font-size: 14px;
+            z-index: 10;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="color" style="background-color:red;"></div>
+    <div class="color" style="background-color:green;"></div>
+    <div class="color" style="background-color:blue;"></div>
+    <div class="color" style="background-color:yellow;"></div>
+    <div class="color" style="background-color:magenta;"></div>
+    <div class="color" style="background-color:cyan;"></div>
+    <div class="color" style="background-color:white;"></div>
+    <div class="color" style="background-color:black;"></div>
+    <div id="ads">Your Ad Here</div>
+
+</body>
+
+</html>
